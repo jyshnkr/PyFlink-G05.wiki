@@ -1,1 +1,1 @@
-My work-log will be added here 
+with an example of written page rank 3/25/2022
