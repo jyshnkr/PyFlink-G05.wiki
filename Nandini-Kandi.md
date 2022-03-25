@@ -1,3 +1,3 @@
-Hi, Welcome to my page
+Hi, Welcome to my page.
 
-Now I created the issues, work, and contributor pages in the Wiki.
+I have initiated the wiki for our repository and created sub-pages namely contributions, work, issues, and also allocated sub-pages for every team member.
