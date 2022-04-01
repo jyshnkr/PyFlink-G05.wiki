@@ -1,13 +1,9 @@
 Welcome to the PyFlink-G05 wiki!
 
-[Abhilash Ramavaram](https://github.com/jyshnkr/PyFlink-G05/wiki/Abhilash-Ramavaram)
+Find the links for Contributions, work and issues below.
 
-[JayaShankar Mangina](https://github.com/jyshnkr/PyFlink-G05/wiki/JayaShankar-Mangina)
+1. [Contributions](https://github.com/jyshnkr/PyFlink-G05/wiki/Contributions) 
 
-[Madhu Babu Arla](https://github.com/jyshnkr/PyFlink-G05/wiki/Madhu-Babu-Arla)
+1. [Issues](https://github.com/jyshnkr/PyFlink-G05/wiki/Issues)
 
-[Nandini Kandi](https://github.com/jyshnkr/PyFlink-G05/wiki/Nandini-Kandi)
-
-[Pariveshita Thota](https://github.com/jyshnkr/PyFlink-G05/wiki/Pariveshita-Thota)
-
-[Sai Naga Anu Teja Gunda](https://github.com/jyshnkr/PyFlink-G05/wiki/Sai-Naga-Anu-Teja-Gunda)
+1. [Work](https://github.com/jyshnkr/PyFlink-G05/wiki/Work)
