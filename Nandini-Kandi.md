@@ -27,4 +27,4 @@ Added deleteFiles() and runJob2Iteration() methods.
 Updated MinimalPageRankKandi.
 Updated README.md
 Pushed all code changes to GitHub.
-Here I am getting an error while compiling. 
+And finally got the expected output.
